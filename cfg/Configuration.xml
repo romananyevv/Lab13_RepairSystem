@@ -250,9 +250,17 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>Раздел</Subsystem>
+			<CommonModule>ЗаполнениеДемо</CommonModule>
 			<Catalog>Оборудование</Catalog>
 			<Catalog>ВидыНеисправностей</Catalog>
 			<Catalog>Сотрудники</Catalog>
+			<Enum>СтатусыЗаявок</Enum>
+			<InformationRegister>СтатусыЗаявокИстория</InformationRegister>
+			<AccumulationRegister>ВремяВыполненияЗаявок</AccumulationRegister>
+			<Document>ЗаявкаНаРемонт</Document>
+			<Report>ЗагруженностьРемонтнойСлужбы</Report>
+			<Report>РейтингНеисправностей</Report>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
