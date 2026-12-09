@@ -250,6 +250,8 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Enum>СтатусыЗаявок</Enum>
+			<Document>ЗаявкаНаРемонт</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
