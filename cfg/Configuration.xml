@@ -250,6 +250,10 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>Раздел</Subsystem>
+			<CommonModule>ЗаполнениеДемо</CommonModule>
+			<Report>ЗагруженностьРемонтнойСлужбы</Report>
+			<Report>РейтингНеисправностей</Report>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
