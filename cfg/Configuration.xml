@@ -250,6 +250,8 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<InformationRegister>СтатусыЗаявокИстория</InformationRegister>
+			<AccumulationRegister>ВремяВыполненияЗаявок</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
